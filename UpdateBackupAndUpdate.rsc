@@ -129,7 +129,7 @@
 # Skip replacement if no changes are detected
 :if ($newSource = $oldSource) do={
     :log info ($logPrefix . "Already up to date")
-    :return
+    :exit
 }
 
 # Check syntax before replacing the existing script
